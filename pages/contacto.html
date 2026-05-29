@@ -25,14 +25,26 @@
     <main>
         <h2>INGRESE SUS DATOS PARA QUE NOS CONTACTEMOS CON USTED</h2>
         <form action="#">
-            <label for="nombre">Ingrese su nombre completo</label> <br>
-            <input type="text" id="nombre" placeholder="Eduardo Sebastian Rivera Quirola"> <br><br>
-            <label for="email">Ingrese su email</label> <br>
+            <label for="nombreP">Ingrese los nombres completo del postulante </label> <br>
+            <input type="text" id="nombreP" placeholder="Nombre Postulante"> <br><br>
+            <label for="nombreR">Ingrese el nombre del representante legal </label> <br>
+            <input type="text" id="nombreR" placeholder="Nombre Representante"> <br><br>
+            <label for="representante">Ingrese que es para el postulante</label> <br>
+            <select name="representante" id="representante">
+                <option value="padres">Padre/Madre</option>
+                <option value="hermano">Hermano</option>
+                <option value="abuelos">Abuelo</option>
+                <option value="familiar">Familiar Lejano</option>
+                <option value="conocido">Conocido</option>
+            </select> <br><br>
+            <label for="email">Ingrese un email de contacto</label> <br>
             <input type="email" id="email" placeholder="example@gmail.com"><br><br>
             <label for="numeroContanto">Ingrese un numero de contacto</label> <br>
             <input type="number" placeholder="0986497202" id="numeroContacto"><br><br>
             <label for="edad">Ingrese la edad del postulante</label><br>
             <input type="number" id="edad" placeholder="13"><br><br>
+            <label for="nacimiento">Ingrese su fecha de nacimiento del postulante</label> <br>
+            <input type="date" id="nacimiento" class="formularios"> <br><br> 
             <label for="ciudad">Seleccione su ciudad</label><br>
             <select name="ciudad" id="ciudad">
                 <option value="uio">Quito</option>
@@ -40,6 +52,7 @@
                 <option value="gyq">Guayaquil</option>
                 <option value="stoD">Santo Domingo</option>
                 <option value="esm">Esmeraldas</option>
+                <option value="ltga">Latacunga</option>
             </select>
             <p>Seleccione su genero</p>
             <input type="radio" id="masculino">
@@ -47,11 +60,13 @@
             <input type="radio" id="femenino">
             <label for="femenino">Femenino</label><br><br>
             <label for="foto">Suba una foto de la Cedula de postulante</label> <br>
-        <input type="file" id="foto"> <br><br>
-        <input type="checkbox" id="condiciones">
-        <label for="condiciones">Acepto los términos y condiciones</label> <br> <br>
-        <input type="submit" value="Enviar los Datos">
-        <input type="reset" value="Limpiar">
+            <input type="file" id="foto"> <br><br>
+            <label for="comentarios">Ingrese los motivos para ingresar a nuestro instituto:</label> <br>
+            <textarea name="comentarios" id="comentarios" rows="5" cols="40" placeholder="Ingrese aqui la informacion..."></textarea> <br><br>
+            <input type="checkbox" id="condiciones">
+            <label for="condiciones">Acepto los términos y condiciones</label> <br> <br>
+            <input type="submit" value="Enviar los Datos">
+            <input type="reset" value="Limpiar">
         </form>
     </main>
     <div><br><br><br><br></div>
