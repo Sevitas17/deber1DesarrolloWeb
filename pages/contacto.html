@@ -29,7 +29,7 @@
             <input type="text" id="nombreP" placeholder="Nombre Postulante"> <br><br>
             <label for="nombreR">Ingrese el nombre del representante legal </label> <br>
             <input type="text" id="nombreR" placeholder="Nombre Representante"> <br><br>
-            <label for="representante">Ingrese que es para el postulante</label> <br>
+            <label for="representante">Ingrese su relacion con el postulante</label> <br>
             <select name="representante" id="representante">
                 <option value="padres">Padre/Madre</option>
                 <option value="hermano">Hermano</option>
@@ -44,7 +44,12 @@
             <label for="edad">Ingrese la edad del postulante</label><br>
             <input type="number" id="edad" placeholder="13"><br><br>
             <label for="nacimiento">Ingrese su fecha de nacimiento del postulante</label> <br>
-            <input type="date" id="nacimiento" class="formularios"> <br><br> 
+            <input type="date" id="nacimiento" class="formularios"> <br>
+            <p>Seleccione nacionalidad del postulante</p>
+            <input type="radio" id="ecu">
+            <label for="ecua">Ecuatoriano</label>
+            <input type="radio" id="ext">
+            <label for="ext">Extranjero</label><br><br>
             <label for="ciudad">Seleccione su ciudad</label><br>
             <select name="ciudad" id="ciudad">
                 <option value="uio">Quito</option>
@@ -53,6 +58,7 @@
                 <option value="stoD">Santo Domingo</option>
                 <option value="esm">Esmeraldas</option>
                 <option value="ltga">Latacunga</option>
+                <option value="otro">Otro</option>
             </select>
             <p>Seleccione su genero</p>
             <input type="radio" id="masculino">
