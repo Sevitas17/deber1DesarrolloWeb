@@ -6,6 +6,59 @@
     <title>Contacto</title>
 </head>
 <body>
-    
+        <header>
+        <img src="../imagenes/iconoEscuela.png" alt="Logo Escuela" width="80px">
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">Home</a>
+                </li>
+                <li>
+                    <a href="servicios.html">Servicios</a>
+                </li>
+                <li>
+                    <a href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>INGRESE SUS DATOS PARA QUE NOS CONTACTEMOS CON USTED</h2>
+        <form action="#">
+            <label for="nombre">Ingrese su nombre completo</label> <br>
+            <input type="text" id="nombre" placeholder="Eduardo Sebastian Rivera Quirola"> <br><br>
+            <label for="email">Ingrese su email</label> <br>
+            <input type="email" id="email" placeholder="example@gmail.com"><br><br>
+            <label for="numeroContanto">Ingrese un numero de contacto</label> <br>
+            <input type="number" placeholder="0986497202" id="numeroContacto"><br><br>
+            <label for="edad">Ingrese la edad del postulante</label><br>
+            <input type="number" id="edad" placeholder="13"><br><br>
+            <label for="ciudad">Seleccione su ciudad</label><br>
+            <select name="ciudad" id="ciudad">
+                <option value="uio">Quito</option>
+                <option value="cuenca">Cuenca</option>
+                <option value="gyq">Guayaquil</option>
+                <option value="stoD">Santo Domingo</option>
+                <option value="esm">Esmeraldas</option>
+            </select>
+            <p>Seleccione su genero</p>
+            <input type="radio" id="masculino">
+            <label for="masculino">Masculino</label>
+            <input type="radio" id="femenino">
+            <label for="femenino">Femenino</label><br><br>
+            <label for="foto">Suba una foto de la Cedula de postulante</label> <br>
+        <input type="file" id="foto"> <br><br>
+        <input type="checkbox" id="condiciones">
+        <label for="condiciones">Acepto los términos y condiciones</label> <br> <br>
+        <input type="submit" value="Enviar los Datos">
+        <input type="reset" value="Limpiar">
+        </form>
+    </main>
+    <div><br><br><br><br></div>
+    <footer>
+        <div>
+            <strong> Sebastian Rivera</strong> <br> COPYRIGTH - 2026
+        </div>
+    </footer>
 </body>
 </html>
